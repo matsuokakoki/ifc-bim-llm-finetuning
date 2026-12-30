@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/8c6211d0-9b49-435e-9913-0137b31f8b68
+https://github.com/user-attachments/assets/5daaf4ec-e6db-429d-ad05-f6692ac5f0af
 
 An experiment adapting Gemma 3 1B IT for IFC/BIM question answering with LoRA. This repository records the training and evaluation workflow, exact-question overlap checks, aggregate metrics, and 50 generated comparisons. The reported metrics do not establish factual correctness.
 
