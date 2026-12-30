@@ -1,5 +1,9 @@
 # IFC/BIM question answering with Gemma 3 1B and LoRA
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/9c25aed9-6530-488a-a723-c00694462148
+
 An experiment adapting Gemma 3 1B IT for IFC/BIM question answering with LoRA. This repository records the training and evaluation workflow, exact-question overlap checks, aggregate metrics, and 50 generated comparisons. The reported metrics do not establish factual correctness.
 
 IFC/BIM の質問応答を Gemma 3 1B IT に追加学習し、重複除去後の評価結果と生成例を記録した実験です。背景と図解は [Zenn の記事](https://zenn.dev/onestruction/articles/70daae53d48f02) を参照してください。
